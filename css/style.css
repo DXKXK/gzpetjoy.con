@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(245, 241, 241);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 头部大图及其内容 */
+.Container {
+    width: 80dvw;
+    height: 100%;
+    background-color: rgb(254, 254, 243);
+}
+
+.Container .Banner {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background-image: url("../images/banner.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.Container .Banner .BannerContent {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 5dvh;
+    padding-bottom: 5dvh;
+    position: relative;
+    /* background-color: aqua; */
+}
+
+/* 标题 */
+.Container .Banner h1 {
+    width: 75%;
+    height: 120px;
+    font-size: 40px;
+    /* background-color: antiquewhite; */
+    line-height: 50px;
+    display: block;
+    white-space: initial;
+    color: rgb(66, 107, 66);
+    margin-bottom: 20px;
+}
+
+/* 列表 */
+.Container .Banner ul {
+    /* background-color: aquamarine; */
+    width: 65%;
+    list-style: none;
+}
+
+.Container .Banner ul li {
+    font-size: 20px;
+    line-height: 50px;
+    /* 设置定位用于设置前面的图标 */
+    position: relative;
+}
+
+.Container .Banner ul li::before {
+    position: absolute;
+    content: "";
+    height: 50%;
+    top: 50%;
+    transform: translateY(-50%) translateX(-129%);
+    aspect-ratio: 1/1;
+    background-image: url("../images/icons/right_G.png");
+    background-size: cover;
+}
+
+/* 按钮 */
+.Container .Banner .BannerButton {
+    margin: 10px;
+    height: 80px;
+    width: 75%;
+    /* background-color: blue; */
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.Container .Banner .BannerButton button {
+    width: 35%;
+    height: 70%;
+    border-radius: 50px;
+    border: none;
+    font-size: 20px;
+    /* 渐变背景色 */
+    background: linear-gradient(to bottom, #f8ee8f, #fddb18);
+}
+
+/* _________________________________________________________ */
+/* 中间四个核心模块 */
+.CardInfo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* 标题 */
+.CardInfo .CardInfoTitle {
+    width: 100%;
+    font-size: 30px;
+    text-align: center;
+}
+
+.CardInfo .CardInfoTitle p {
+    line-height: 80px;
+    /* 调整字体间距 */
+    letter-spacing: 3px;
+}
+
+/* 卡片 */
+.CardInfo .Card {
+    width: 90%;
+    aspect-ratio: 16/9;
+    /* background-color: aqua; */
+    display: grid;
+    /* 两行两列 */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.CardInfo .Card .CardItem {
+    margin: 3%;
+    padding: 3px;
+    position: relative;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    /* 背景图片设置 */
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.CardInfo .Card .CardItem:nth-child(1) {
+    background-image: url("../images/card1.png");
+}
+
+.CardInfo .Card .CardItem:nth-child(2) {
+    background-image: url("../images/card2.png");
+}
+
+.CardInfo .Card .CardItem:nth-child(3) {
+    background-image: url("../images/card3.png");
+}
+
+.CardInfo .Card .CardItem:nth-child(4) {
+    background-image: url("../images/card4.png");
+}
+
+.CardInfo .Card .CardItem .CardItemContent {
+    padding: 10px;
+    width: 80%;
+    height: 100%;
+}
+
+.CardInfo .Card .CardItem .CardItemContent h3 {
+    margin-top: 5%;
+    margin-left: 5%;
+    margin-bottom: 10px;
+}
+
+.CardInfo .Card .CardItem .CardItemContent ul {
+    margin-top: 20px;
+    list-style: none;
+    padding-left: 12%;
+}
+
+.CardInfo .Card .CardItem .CardItemContent ul li {
+    position: relative;
+    line-height: 30px;
+}
+
+.CardInfo .Card .CardItem .CardItemContent ul li::before {
+    position: absolute;
+    content: "";
+    height: 50%;
+    top: 50%;
+    transform: translateY(-50%) translateX(-129%);
+    aspect-ratio: 1/1;
+    background-size: cover;
+}
+
+.CardInfo .Card .CardItem:nth-child(1) .CardItemContent ul li::before,
+.CardInfo .Card .CardItem:nth-child(3) .CardItemContent ul li::before {
+    background-image: url("../images/icons/right_Y.png");
+}
+
+.CardInfo .Card .CardItem:nth-child(2) .CardItemContent ul li::before,
+.CardInfo .Card .CardItem:nth-child(4) .CardItemContent ul li::before {
+    background-image: url("../images/icons/right_G.png");
+}
+
+.CardInfo .Card .CardItem .CardItemBtn {
+    width: 50%;
+    height: 20%;
+    /* background-color: lightblue; */
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.CardInfo .Card .CardItem:nth-child(1) .CardItemBtn,
+.CardInfo .Card .CardItem:nth-child(3) .CardItemBtn {
+    background: linear-gradient(to right, #bcb18c, #bcb18c, transparent);
+}
+
+.CardInfo .Card .CardItem:nth-child(2) .CardItemBtn,
+.CardInfo .Card .CardItem:nth-child(4) .CardItemBtn {
+    background: linear-gradient(to right, #6f947a, #6f947a, transparent);
+}
+
+/* __________________________________________________________________ */
+/* 公司介绍 */
+/* 标题 */
+.CompanyInfo {
+    margin-top: 50px;
+    width: 100%;
+    aspect-ratio: 16/6;
+    margin-bottom: 50px;
+    /* background-color: #fddb18; */
+}
+
+.CompanyInfo .CompanyInfoTitle {
+    width: 100%;
+    height: 120px;
+    line-height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+/* 信息 */
+/* 图片部分 */
+.CompanyInfo .CompanyInfoContent {
+    width: 100%;
+    height: calc(100% - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.CompanyInfo .CompanyInfoContent .CompanyInfoImage{
+    position: relative;
+    width: 60%;
+    height: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url("../images/company.png");
+}
+/* 设置遮罩层使背景图片向右透明 */
+.CompanyInfo .CompanyInfoContent .CompanyInfoImage::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, transparent, transparent, #fefef4);
+    z-index: 1;
+    pointer-events: none;
+}
+/* 列表部分 */
+.CompanyInfo .CompanyInfoContent .CompanyInfoList{
+    position: relative;
+    width: 40%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.CompanyInfo .CompanyInfoContent .CompanyInfoList ul{
+    list-style: none;
+    width: 100%;
+}
+.CompanyInfo .CompanyInfoContent .CompanyInfoList ul li{
+    line-height: 45px;
+    font-size: 20px;
+    transform: translateX(10%);
+}
+.CompanyInfo .CompanyInfoContent .CompanyInfoList ul li::before{
+    position: absolute;
+    content: "";
+    height: 50%;
+    top: 50%;
+    transform: translateY(-50%) translateX(-129%);
+    aspect-ratio: 1/1;
+    background-size: cover;
+    background-image: url("../images/icons/right_G.png");
+}
